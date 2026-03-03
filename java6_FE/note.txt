@@ -1,0 +1,11 @@
+1. Bootstrap (class = "table table-hover" container, mt-2, bg-danger,...)
+(Table, form, layout [Header, Footer])
+2. list: v-for
+3. render: v-if và v-show
+4. binding: v-model, props, ref, reactive, emit (thăng con -> thằng cha)
+
+5. Tạo đối tượng TacGia gồm các trường: 
+id - Number, ten - String, gioiTinh - Boolean, diaChi - String, tuoi - Number -> sẽ define tại component phụ trách
+6. Hiển thị bảng (v-for)
+
+7. router -> npm install vue-router
